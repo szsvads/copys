@@ -32,6 +32,8 @@
   .gravada .abrir { color:var(--ciano); }
   .corpo { padding:4px 0 24px; }
   .corpo .fala { font-size:22px; margin-bottom:14px; }
+  .parte { margin:24px 0 8px; color:var(--rosa); font-size:18px; font-weight:800; letter-spacing:.06em; }
+  .corpo .parte:first-child { margin-top:4px; }
   .cena { padding:14px 16px; margin-bottom:20px; background:var(--cartao); border:1px solid var(--linha); border-radius:12px; font-size:18px; }
   .cena strong { display:block; color:var(--ciano); font-size:16px; }
   .acoes { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
@@ -121,9 +123,13 @@ function produto(p) {
       "Copy " + (i + 1), el("span", { className: "fraco", textContent: c.tela }));
     const copiar = el("button", { type: "button", textContent: "Copiar texto" });
     const concluir = el("button", { type: "button", className: "principal" });
+    // Toda copy segue a mesma ordem: 1ª fala é o HOOK, as duas últimas são o CTA.
+    const falas = c.texto.map(t => el("p", { className: "fala", textContent: t }));
+    const titulo = nome => el("h2", { className: "parte", textContent: nome });
     const corpo = el("div", { className: "corpo", hidden: true },
-      ...(c.cena ? [el("p", { className: "cena" }, el("strong", { textContent: "🎬 Ideia de cena para o hook" }), c.cena)] : []),
-      ...c.texto.map(t => el("p", { className: "fala", textContent: t })),
+      titulo("HOOK"),
+      ...(c.cena ? [el("p", { className: "cena" }, el("strong", { textContent: "🎬 Ideia de cena" }), c.cena)] : []),
+      ...falas.slice(0, 1), titulo("BODY"), ...falas.slice(1, -2), titulo("CTA"), ...falas.slice(-2),
       el("p", { className: "fraco", textContent: "Texto na tela: " + c.tela }),
       el("div", { className: "acoes" }, concluir, copiar));
     const item = el("div", { className: "item" }, el("div", { className: "topo" }, caixa, abrir), corpo);

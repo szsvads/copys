@@ -52,10 +52,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-04",
-        tela: "Só cuida do cabelo no banho? 🚿",
+        tela: "Não acaba no banho 🚿",
         cena: "Mão abre o chuveiro, a água cai, e você fecha o registro de repente na hora do \"presta atenção\".",
         texto: [
-          "Se você só cuida do cabelo na hora do banho, presta atenção nisso.",
+          "Fecha o chuveiro e presta atenção: cuidar do cabelo não acaba aí.",
           "O banho cuida do fio por fora, só que o cabelo também precisa de nutriente.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
@@ -85,7 +85,7 @@ const PRODUTOS = [
         tela: "O que o shampoo não faz 🤫",
         cena: "Espuma de shampoo na palma da mão. Você olha pra ela e sopra na direção da câmera.",
         texto: [
-          "Seu shampoo pode ser ótimo, mas tem uma coisa que ele não faz.",
+          "Seu shampoo tá te escondendo uma coisa.",
           "Ele não cuida da parte de dentro, e o cabelo também precisa de nutriente.",
           "E é pra isso que existe o Fit Hair.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
@@ -157,10 +157,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-11",
-        tela: "Vive de cabelo preso? 😩",
+        tela: "Só conhece o coque? 😩",
         cena: "Câmera atrás de você: prende o cabelo num coque em 2 segundos e sai andando sem olhar no espelho.",
         texto: [
-          "Se você acorda, prende o cabelo e nem olha pra ele, esse vídeo é pra você.",
+          "Acordou, coque. Saiu, coque. Dormiu, coque. Seu cabelo só conhece o coque?",
           "Às vezes a gente só lembra de passar produto e esquece de cuidar por dentro.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
@@ -232,11 +232,11 @@ const PRODUTOS = [
       },
       {
         id: "fh-16",
-        tela: "Lava, hidrata e esquece 🤦‍♀️",
+        tela: "Pronto? Pronto nada 🤦‍♀️",
         cena: "Três cortes bem rápidos: espuma, creme na mão, toalha na cabeça. Aí você para e olha pra câmera.",
         texto: [
-          "Todo mundo faz a mesma coisa com o cabelo: lava, hidrata e esquece do resto.",
-          "E o resto é o cuidado por dentro, porque o cabelo também precisa de nutriente.",
+          "Lavou, hidratou, secou o cabelo. Pronto? Pronto nada.",
+          "Faltou o cuidado por dentro, porque o cabelo também precisa de nutriente.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
           "É uma cápsula por dia, depois do almoço, e tá feito.",
@@ -247,10 +247,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-17",
-        tela: "Quase ninguém fala disso 🤔",
+        tela: "Fofoca de cabelo 👂",
         cena: "Chega bem perto da câmera, olha pros lados e fala baixinho, como quem conta um segredo.",
         texto: [
-          "Repara: quase ninguém fala de cuidar do cabelo por dentro.",
+          "Fofoca de cabelo: tem uma parte que todo mundo esquece de cuidar.",
           "Só se fala em creme, em óleo, em finalizador. E os nutrientes, cadê?",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
@@ -296,7 +296,7 @@ const PRODUTOS = [
         cena: "Abre uma agenda cheia de anotação, olha pra câmera e fecha a agenda.",
         texto: [
           "Eu admiro quem consegue fazer cronograma capilar toda semana.",
-          "Porque a vida é corrida, né? Então o cuidado por dentro tem que ser simples.",
+          "Porque a vida é corrida, né? Então cuidar do cabelo por dentro tem que ser simples.",
           "E é pra isso que existe o Fit Hair.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
           "Você toma uma cápsula por dia e acabou.",
@@ -307,11 +307,11 @@ const PRODUTOS = [
       },
       {
         id: "fh-21",
-        tela: "Pra quem tem preguiça 🙋‍♀️",
+        tela: "Nem tenta negar 🙋‍♀️",
         cena: "Deitada na cama ou no sofá, estica o braço pra pegar um creme longe e desiste no meio.",
         texto: [
-          "Tem preguiça de cuidar do cabelo? Então fica aqui, que esse vídeo é pra você.",
-          "Tem um cuidado por dentro que leva menos tempo do que escovar os dentes.",
+          "Eu sei que você tem preguiça de cuidar do cabelo. Nem tenta negar.",
+          "Só que tem um cuidado por dentro que leva menos tempo do que escovar os dentes.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Vem biotina, colágeno, silício e zinco, tudo na mesma fórmula.",
           "É só uma cápsula por dia, sem complicar.",
@@ -367,10 +367,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-25",
-        tela: "Você lê o rótulo? 🔍",
+        tela: "Lê o rótulo. Eu espero 🔍",
         cena: "Pega um pote sem mostrar a marca, vira o rótulo e aperta o olho pra ler a letrinha.",
         texto: [
-          "Você já parou pra ler o que tem na sua vitamina de cabelo?",
+          "Pega a sua vitamina de cabelo e lê o rótulo agora. Eu espero.",
           "Muita gente compra só pela embalagem, e o que importa são os nutrientes lá dentro.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
@@ -382,10 +382,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-26",
-        tela: "Não compra a primeira vitamina 👀",
+        tela: "Não compra no escuro 👀",
         cena: "Mão passando por vários potes sem marca aparecendo, para em um e balança o dedo dizendo não.",
         texto: [
-          "Vitamina de cabelo: não compra a primeira que aparecer.",
+          "Não compra vitamina de cabelo no escuro.",
           "Vê se ela junta vários nutrientes ou se você vai ter que comprar um monte de pote.",
           "Então deixa eu te apresentar o Fit Hair.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
@@ -412,10 +412,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-28",
-        tela: "Você toma só biotina? 😳",
+        tela: "Só biotina? 😳",
         cena: "Mostra um pote só na palma da mão e levanta o dedo indicador: um. Depois faz cara de \"só isso?\".",
         texto: [
-          "Você toma só biotina pro cabelo? Então olha isso aqui.",
+          "Só biotina? Seu cabelo não vive só disso.",
           "Biotina é ótima, mas tem outros nutrientes que o cabelo também precisa.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
@@ -457,10 +457,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-31",
-        tela: "E depois dos 40? 💁‍♀️",
+        tela: "Igual quando tinha 20? 💁‍♀️",
         cena: "Na frente do espelho, passa a mão no cabelo com calma e depois olha pra câmera.",
         texto: [
-          "Depois dos 40, você mudou o jeito de cuidar do cabelo?",
+          "Passou dos 40 e ainda cuida do cabelo igual quando tinha 20?",
           "Porque é fácil ficar só no shampoo de sempre e esquecer que o cabelo também precisa de nutriente.",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "É biotina, zinco, cobre, vitamina C, tudo no mesmo pote.",
@@ -472,10 +472,10 @@ const PRODUTOS = [
       },
       {
         id: "fh-32",
-        tela: "A parte que ninguém vê 👀",
+        tela: "A parte que você pula 👀",
         cena: "Arruma o cabelo no espelho, vira e aponta pra dentro, com a mão no peito.",
         texto: [
-          "Tem mulher que capricha no cabelo e esquece justamente a parte que ninguém vê.",
+          "Aposto que tem uma parte do cuidado com o cabelo que você pula.",
           "É a parte de dentro, porque cabelo também precisa de nutriente.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
@@ -532,11 +532,11 @@ const PRODUTOS = [
       },
       {
         id: "fh-36",
-        tela: "Mais um creme? Calma 🙅‍♀️",
+        tela: "Larga esse creme 🙅‍♀️",
         cena: "Vai abrir um creme novo, para e fecha a tampa bem devagar olhando pra câmera.",
         texto: [
-          "Seu cabelo não precisa de mais um creme.",
-          "Creme ele já tem de sobra. O que quase sempre fica de fora é o cuidado por dentro.",
+          "Larga esse creme. Seu cabelo já tem creme demais.",
+          "O que quase sempre fica de fora é o cuidado por dentro.",
           "Aí que entra o Fit Hair.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
           "É tomar uma cápsula por dia e já foi.",
@@ -625,7 +625,7 @@ const PRODUTOS = [
         tela: "Tem gente que compra de novo 🔁",
         cena: "Vira o pote vazio de cabeça pra baixo, balança e coloca um cheio do lado.",
         texto: [
-          "Tem gente que termina esse pote e volta pra comprar de novo.",
+          "Acabou o pote, e tem gente que já volta pra comprar outro.",
           "E ele é pra cuidar do cabelo por dentro, aquela parte que a gente costuma esquecer.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
@@ -640,8 +640,8 @@ const PRODUTOS = [
         tela: "Cheio de avaliação positiva ⭐",
         cena: "Tela do celular rolando os comentários do produto, sem mostrar preço nem nome de ninguém.",
         texto: [
-          "Esse pote aqui tá cheio de avaliação positiva, e eu fui entender por quê.",
-          "Olhei a fórmula, e já vem vários nutrientes juntos pra cuidar do cabelo por dentro.",
+          "Esse pote tem tanta avaliação positiva que eu fui ler a fórmula.",
+          "E já vem vários nutrientes juntos pra cuidar do cabelo por dentro.",
           "Esse aqui é o Fit Hair, da Always Fit.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
           "É uma cápsula por dia, depois do almoço, e tá feito.",
@@ -655,7 +655,7 @@ const PRODUTOS = [
         tela: "Esse pote vive aparecendo aí? 🤔",
         cena: "Pote na mesa. A mão entra, empurra ele pra perto da câmera e bate o dedo na tampa.",
         texto: [
-          "Você já viu esse pote mil vezes por aqui e nunca parou pra ver o que é?",
+          "Para de passar reto por esse pote. Você já viu ele mil vezes aqui.",
           "Então deixa eu te explicar rapidinho, porque é bem simples.",
           "Esse é o Fit Hair, da Always Fit, pra cuidar do cabelo por dentro.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
