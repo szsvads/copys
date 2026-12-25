@@ -32,6 +32,8 @@
   .gravada .abrir { color:var(--ciano); }
   .corpo { padding:4px 0 24px; }
   .corpo .fala { font-size:22px; margin-bottom:14px; }
+  .cena { padding:14px 16px; margin-bottom:20px; background:var(--cartao); border:1px solid var(--linha); border-radius:12px; font-size:18px; }
+  .cena strong { display:block; color:var(--ciano); font-size:16px; }
   .acoes { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
   .acoes button { min-height:48px; padding:0 20px; border:1px solid var(--linha); border-radius:10px; background:none; cursor:pointer; }
   .acoes .principal { background:var(--rosa); border-color:transparent; color:#fff; font-size:19px; font-weight:700; }
@@ -120,6 +122,7 @@ function produto(p) {
     const copiar = el("button", { type: "button", textContent: "Copiar texto" });
     const concluir = el("button", { type: "button", className: "principal" });
     const corpo = el("div", { className: "corpo", hidden: true },
+      ...(c.cena ? [el("p", { className: "cena" }, el("strong", { textContent: "🎬 Ideia de cena para o hook" }), c.cena)] : []),
       ...c.texto.map(t => el("p", { className: "fala", textContent: t })),
       el("p", { className: "fraco", textContent: "Texto na tela: " + c.tela }),
       el("div", { className: "acoes" }, concluir, copiar));
