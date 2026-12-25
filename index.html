@@ -6,35 +6,35 @@
 <meta name="robots" content="noindex">
 <title>Copy's para gravar</title>
 <style>
-  :root { --fundo:#fff; --texto:#1d1b20; --fraco:#66616d; --linha:#dcd8e0; --cor:#a3154f; --sobre:#fff; --feito:#17703f; }
-  @media (prefers-color-scheme: dark) {
-    :root { --fundo:#17151a; --texto:#f3f0f5; --fraco:#aaa3b2; --linha:#38333e; --cor:#ff8db5; --sobre:#2b0515; --feito:#6fd39b; }
-  }
+  :root { color-scheme:dark; --fundo:#000; --cartao:#161616; --texto:#fff; --fraco:#a8a8a8; --linha:#2f2f2f; --rosa:#fe2c55; --rosa-escuro:#d91f45; --ciano:#25f4ee; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--fundo); color:var(--texto); font:18px/1.5 system-ui, "Segoe UI", sans-serif; }
   main { max-width:640px; margin:0 auto; padding:24px 16px 64px; }
-  h1 { font-size:28px; line-height:1.2; margin:0 0 20px; }
+  h1 { font-size:32px; line-height:1.2; font-weight:800; margin:0 0 20px; text-shadow:-1.5px -1px 0 var(--ciano), 1.5px 1px 0 var(--rosa); }
   p { margin:0; }
   button, a { font:inherit; color:inherit; }
-  :focus-visible { outline:3px solid var(--cor); outline-offset:2px; }
+  :focus-visible { outline:3px solid var(--ciano); outline-offset:2px; }
   #aviso { padding:10px 16px; text-align:center; font-size:16px; border-bottom:1px solid var(--linha); }
   .fraco { color:var(--fraco); font-size:16px; }
-  .produto { display:block; padding:20px; margin-bottom:12px; border:1px solid var(--linha); border-radius:12px; text-decoration:none; }
-  .produto:hover { border-color:var(--cor); }
+  .produto { display:block; padding:20px; margin-bottom:12px; background:var(--cartao); border:1px solid var(--linha); border-radius:12px; text-decoration:none; }
+  .produto:hover { border-color:var(--ciano); }
   .produto strong { display:block; font-size:22px; }
-  .voltar { display:inline-block; padding:10px 0; margin-bottom:8px; color:var(--cor); }
+  .voltar { display:inline-flex; align-items:center; gap:8px; min-height:48px; padding:0 22px 0 16px; margin-bottom:24px; border-radius:24px; background:var(--rosa); color:#fff; font-size:19px; font-weight:700; text-decoration:none; }
+  .voltar svg { width:20px; height:20px; }
+  .voltar:hover, .acoes .principal:hover { background:var(--rosa-escuro); }
+  .voltar:active { transform:scale(.96); }
   .item { border-top:1px solid var(--linha); }
   .item:last-child { border-bottom:1px solid var(--linha); }
   .topo { display:flex; align-items:center; gap:12px; }
-  .topo input { width:26px; height:26px; margin:0; flex:none; accent-color:var(--feito); }
+  .topo input { width:26px; height:26px; margin:0; flex:none; accent-color:var(--ciano); }
   .abrir { flex:1; min-width:0; padding:16px 0; border:0; background:none; text-align:left; cursor:pointer; font-weight:600; }
   .abrir span { display:block; font-weight:400; }
-  .gravada .abrir { color:var(--feito); }
+  .gravada .abrir { color:var(--ciano); }
   .corpo { padding:4px 0 24px; }
   .corpo .fala { font-size:22px; margin-bottom:14px; }
   .acoes { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
   .acoes button { min-height:48px; padding:0 20px; border:1px solid var(--linha); border-radius:10px; background:none; cursor:pointer; }
-  .acoes .principal { background:var(--cor); border-color:var(--cor); color:var(--sobre); font-weight:600; }
+  .acoes .principal { background:var(--rosa); border-color:transparent; color:#fff; font-size:19px; font-weight:700; }
 </style>
 </head>
 <body>
@@ -110,7 +110,7 @@ function produto(p) {
   repintar = () => pintores.forEach(f => f());
   const conta = el("p", { className: "fraco", textContent: resumo(p) });
   const lista = el("div", { style: "margin-top:20px" });
-  app.replaceChildren(el("a", { className: "voltar", href: "#", textContent: "← Produtos" }),
+  app.replaceChildren(el("a", { className: "voltar", href: "#", innerHTML: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Produtos' }),
     el("h1", { textContent: p.nome, style: "margin-bottom:4px" }), conta, lista);
 
   p.copies.forEach((c, i) => {
