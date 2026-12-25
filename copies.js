@@ -21,30 +21,30 @@ const PRODUTOS = [
       },
       {
         id: "fh-02",
-        tela: "E por dentro, quem cuida? 👀",
+        tela: "Já fez essa conta? 👀",
         texto: [
-          "Você gasta com creme, com óleo, com ampola, e esquece que cabelo também se cuida por dentro?",
-          "Porque tudo isso aí fica do lado de fora, né?",
+          "Faz as contas: quanto você já gastou com creme, óleo e ampola pro cabelo?",
+          "E tudo isso fica do lado de fora. Por dentro, ele também precisa de nutriente.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
           "Você toma uma cápsula por dia e acabou.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
           "Se o carrinho laranja ainda aparecer aqui embaixo, é porque ainda não esgotou."
         ]
       },
       {
         id: "fh-03",
-        tela: "Quantos produtos tem no seu banheiro? 😅",
+        tela: "Conta os produtos do seu banheiro 😅",
         texto: [
-          "Quantos produtos de cabelo tem no seu banheiro agora?",
+          "Abre o armário do banheiro e conta quantos produtos de cabelo tem lá.",
           "Aposto que uns cinco. E nenhum deles cuida do cabelo por dentro, né?",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
           "É só uma cápsula por dia, sem complicar.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
         ]
       },
       {
@@ -56,31 +56,31 @@ const PRODUTOS = [
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
           "Não tem segredo: é uma cápsula por dia.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Dá uma olhada aqui embaixo: se o link ainda tá aí, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-05",
         tela: "Para de comprar máscara toda semana ✋",
         texto: [
-          "Para de comprar máscara nova toda semana.",
-          "Antes de testar mais uma, vê se você não tá esquecendo do básico, que é cuidar por dentro.",
+          "Para de comprar máscara de cabelo nova toda semana.",
+          "Antes de testar mais uma, vê se você não tá esquecendo do básico, que são os nutrientes.",
           "Então deixa eu te apresentar o Fit Hair.",
           "Vem biotina, colágeno, silício e zinco, tudo na mesma fórmula.",
           "Uma cápsula por dia, e você nem precisa pensar mais nisso.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Se o link ainda aparece aqui embaixo, é porque ainda tem unidade disponível."
         ]
       },
       {
         id: "fh-06",
-        tela: "Pouca gente lembra disso 🤫",
+        tela: "O que o shampoo não faz 🤫",
         texto: [
-          "Deixa eu te contar uma coisa que pouca gente lembra quando o assunto é cabelo.",
-          "Ele também precisa de nutriente. Não é só shampoo e condicionador.",
+          "Seu shampoo pode ser ótimo, mas tem uma coisa que ele não faz.",
+          "Ele não cuida da parte de dentro, e o cabelo também precisa de nutriente.",
           "E é pra isso que existe o Fit Hair.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
           "É uma cápsula por dia, depois de comer, e pronto.",
@@ -94,13 +94,13 @@ const PRODUTOS = [
         tela: "Você também finge que não viu? 👀",
         texto: [
           "Sabe aquele monte de cabelo que fica na escova e você finge que não viu?",
-          "Pois é, para de fingir e começa a se cuidar, por fora e por dentro.",
+          "Pois é, quem nunca? Só que o cabelo não se cuida só por fora, tem a parte de dentro também.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "É biotina, zinco, cobre, vitamina C, tudo no mesmo pote.",
-          "É uma cápsula depois do almoço e tá feito.",
+          "É uma cápsula por dia, depois do almoço, e tá feito.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
@@ -108,13 +108,13 @@ const PRODUTOS = [
         tela: "Quanto fio ficou no ralo? 😳",
         texto: [
           "Lavou o cabelo e foi olhar quanto fio ficou no ralo?",
-          "Todo mundo já fez isso. E quase ninguém lembra de cuidar do cabelo por dentro.",
+          "Todo mundo já fez isso. E quase ninguém lembra que o cabelo também precisa de nutriente.",
           "Aí que entra o Fit Hair.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
-          "É uma por dia, depois da refeição, e segue a vida.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
-          "Se o carrinho laranja ainda aparecer aqui embaixo, é porque ainda não esgotou."
+          "É uma cápsula por dia, depois da refeição, e segue a vida.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
+          "Olha aqui embaixo: se o carrinho laranja ainda tá aí, é porque não esgotou."
         ]
       },
       {
@@ -122,55 +122,55 @@ const PRODUTOS = [
         tela: "E o cabelo que lute 😂",
         texto: [
           "Você faz luzes, faz progressiva, faz escova, e o cabelo que lute, né?",
-          "Se você exige tanto dele, o mínimo é cuidar por dentro também.",
+          "Se você exige tanto dele, o mínimo é lembrar que ele também precisa de nutriente.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
-          "Tomou uma cápsula no dia, já foi.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "É tomar uma cápsula por dia e já foi.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
         ]
       },
       {
         id: "fh-10",
-        tela: "Chapinha toda semana? 🔥",
+        tela: "Coitado do cabelo 🔥",
         texto: [
-          "Secador, chapinha, babyliss. Seu cabelo passa por isso toda semana?",
+          "Secador na segunda, chapinha na quarta, babyliss no sábado. Coitado do cabelo.",
           "A gente capricha no protetor térmico e esquece dos nutrientes.",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
           "Basta uma cápsula por dia e já foi.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, pode ter acabado."
         ]
       },
       {
         id: "fh-11",
         tela: "Vive de cabelo preso? 😩",
         texto: [
-          "Se você prende o cabelo todo dia porque não gosta de como ele tá, esse vídeo é pra você.",
+          "Se você acorda, prende o cabelo e nem olha pra ele, esse vídeo é pra você.",
           "Às vezes a gente só lembra de passar produto e esquece de cuidar por dentro.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
           "Você toma uma cápsula por dia e acabou.",
           "E o kit com três tá saindo bem mais em conta do que comprar separado.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Se o link ainda aparece aqui embaixo, é porque ainda tem unidade disponível."
         ]
       },
       {
         id: "fh-12",
         tela: "Há quanto tempo você não solta o cabelo? 💭",
         texto: [
-          "Faz quanto tempo que você não gosta do seu cabelo solto?",
-          "Antes de sair comprando mais um creme, lembra que ele também precisa de nutriente.",
+          "Tem gente que já nem lembra a última vez que usou o cabelo solto.",
+          "A gente prende, deixa pra lá, e esquece que o cabelo também precisa de nutriente.",
           "Então deixa eu te apresentar o Fit Hair.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
           "É só uma cápsula por dia, sem complicar.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "Só que é oferta relâmpago, e oferta relâmpago acaba do nada.",
-          "Se você ainda tá vendo o carrinho laranja aqui embaixo, é porque ainda tem algumas unidades."
+          "Vê se o link ainda aparece aqui embaixo. Se aparecer, ainda dá pra pegar o seu."
         ]
       },
       {
@@ -178,26 +178,26 @@ const PRODUTOS = [
         tela: "Não compra outro shampoo ainda 🛑",
         texto: [
           "Não compra mais nenhum shampoo antes de ver isso.",
-          "Shampoo limpa, e limpa bem. Mas nutriente o seu cabelo precisa receber por dentro.",
+          "Shampoo limpa, e limpa bem. Mas o seu cabelo também precisa de nutriente por dentro.",
           "E é pra isso que existe o Fit Hair.",
           "Vem biotina, colágeno, silício e zinco, tudo na mesma fórmula.",
           "Não tem segredo: é uma cápsula por dia.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-14",
-        tela: "Cabelo sem graça e unha fraca? 💅",
+        tela: "Unha e escova têm dia marcado 💅",
         texto: [
-          "Unha fraca e cabelo sem graça: você também tá assim?",
-          "Cabelo e unha precisam de nutriente, e isso não vem dentro do shampoo.",
+          "Você tem dia certo pra fazer a unha e a escova. E pra cuidar por dentro, tem?",
+          "Porque cabelo e unha também precisam de nutriente, e essa parte a gente vive deixando pra depois.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
           "Uma cápsula por dia, e você nem precisa pensar mais nisso.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
           "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
         ]
       },
@@ -205,14 +205,14 @@ const PRODUTOS = [
         id: "fh-15",
         tela: "Base na unha, máscara no cabelo... 💅",
         texto: [
-          "Você passa base na unha e máscara no cabelo, mas e por dentro?",
-          "Porque os dois também precisam de nutriente, e quase ninguém lembra disso.",
+          "Base na unha, máscara no cabelo, e por dentro, nada.",
+          "Só que os dois também precisam de nutriente, e quase ninguém lembra disso.",
           "Aí que entra o Fit Hair.",
           "É biotina, zinco, cobre, vitamina C, tudo no mesmo pote.",
           "É uma cápsula por dia, depois de comer, e pronto.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
         ]
       },
       {
@@ -220,69 +220,69 @@ const PRODUTOS = [
         tela: "Lava, hidrata e esquece 🤦‍♀️",
         texto: [
           "Todo mundo faz a mesma coisa com o cabelo: lava, hidrata e esquece do resto.",
-          "E o resto é justamente o cuidado por dentro.",
+          "E o resto é o cuidado por dentro, porque o cabelo também precisa de nutriente.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
-          "É uma cápsula depois do almoço e tá feito.",
+          "É uma cápsula por dia, depois do almoço, e tá feito.",
           "E o kit com três tá saindo bem mais em conta do que comprar separado.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Dá uma olhada aqui embaixo: se o link ainda tá aí, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-17",
-        tela: "Por que ninguém fala disso? 🤔",
+        tela: "Quase ninguém fala disso 🤔",
         texto: [
-          "Por que quase ninguém fala de cuidar do cabelo por dentro?",
+          "Repara: quase ninguém fala de cuidar do cabelo por dentro.",
           "Só se fala em creme, em óleo, em finalizador. E os nutrientes, cadê?",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
-          "É uma por dia, depois da refeição, e segue a vida.",
+          "É uma cápsula por dia, depois da refeição, e segue a vida.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Se o link ainda aparece aqui embaixo, é porque ainda tem unidade disponível."
         ]
       },
       {
         id: "fh-18",
-        tela: "Tá faltando uma coisa na sua rotina 👇",
+        tela: "Vou adivinhar sua rotina 🔮",
         texto: [
-          "Eu aposto que tá faltando uma coisa na sua rotina de cabelo.",
-          "Shampoo tem, máscara tem, óleo tem. Falta cuidar por dentro.",
+          "Vou adivinhar o que tem na sua rotina de cabelo: shampoo, máscara e óleo.",
+          "Acertei? Só que nessa lista ficaram faltando os nutrientes.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
-          "Tomou uma cápsula no dia, já foi.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "É tomar uma cápsula por dia e já foi.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "Só que é oferta relâmpago, e oferta relâmpago acaba do nada.",
           "Se você ainda tá vendo o carrinho laranja aqui embaixo, é porque ainda tem algumas unidades."
         ]
       },
       {
         id: "fh-19",
-        tela: "Cuidar do cabelo dá trabalho? 😮‍💨",
+        tela: "A tarde inteira no cabelo? 😮‍💨",
         texto: [
-          "Se você acha que cuidar do cabelo dá muito trabalho, olha isso.",
-          "Pra cuidar por dentro, você não precisa de dez passos nem de meia hora no banheiro.",
+          "Você também perde a tarde inteira de domingo cuidando do cabelo?",
+          "Calma, que a parte de dentro não precisa de dez passos nem de tarde livre.",
           "Então deixa eu te apresentar o Fit Hair.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
           "Basta uma cápsula por dia e já foi.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-20",
         tela: "Cronograma capilar? Quem aguenta? 😅",
         texto: [
-          "Quem é que tem tempo pra fazer cronograma capilar toda semana?",
-          "A vida é corrida mesmo. Por isso o cuidado por dentro tem que ser simples.",
+          "Eu admiro quem consegue fazer cronograma capilar toda semana.",
+          "Porque a vida é corrida, né? Então o cuidado por dentro tem que ser simples.",
           "E é pra isso que existe o Fit Hair.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
           "Você toma uma cápsula por dia e acabou.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
-          "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
+          "Olha aqui embaixo: se o carrinho laranja ainda tá aí, é porque não esgotou."
         ]
       },
       {
@@ -301,44 +301,44 @@ const PRODUTOS = [
       },
       {
         id: "fh-22",
-        tela: "E fora do chuveiro? 🚿",
+        tela: "E o cabelo, ganha o quê? 🧴",
         texto: [
-          "Qual foi a última vez que você cuidou do cabelo sem ser no chuveiro?",
-          "Pois é, a gente esquece que o cabelo também precisa de nutriente.",
+          "O seu rosto ganha skincare toda noite. E o cabelo, ganha o quê?",
+          "Pois é, a gente capricha no rosto e esquece que o cabelo também precisa de nutriente.",
           "Aí que entra o Fit Hair.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
           "Não tem segredo: é uma cápsula por dia.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, pode ter acabado."
         ]
       },
       {
         id: "fh-23",
-        tela: "Cinco cremes e ainda reclama 😂",
+        tela: "Comprou só pelo cheirinho? 😂",
         texto: [
-          "Você tem cinco cremes no banheiro e ainda reclama do cabelo?",
-          "Calma, não precisa de mais um. Talvez só esteja faltando cuidar por dentro.",
+          "Confessa: você também compra creme de cabelo só pelo cheirinho?",
+          "Tá tudo bem, eu entendo. Só não esquece que o cabelo também precisa de nutriente.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "É biotina, zinco, cobre, vitamina C, tudo no mesmo pote.",
           "Uma cápsula por dia, e você nem precisa pensar mais nisso.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Se o link ainda aparece aqui embaixo, é porque ainda tem unidade disponível."
         ]
       },
       {
         id: "fh-24",
         tela: "Manda pra aquela amiga 📲",
         texto: [
-          "Manda esse vídeo pra aquela amiga que vive reclamando do cabelo.",
-          "Ela já testou tudo que é creme, mas aposto que esqueceu de cuidar por dentro.",
+          "Manda esse vídeo pra aquela amiga que compra tudo que é creme de cabelo.",
+          "Ela já testou de tudo, mas aposto que nunca pensou nos nutrientes.",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
           "É uma cápsula por dia, depois de comer, e pronto.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "Só que é oferta relâmpago, e oferta relâmpago acaba do nada.",
-          "Se você ainda tá vendo o carrinho laranja aqui embaixo, é porque ainda tem algumas unidades."
+          "Vê se o link ainda aparece aqui embaixo. Se aparecer, ainda dá pra pegar o seu."
         ]
       },
       {
@@ -346,38 +346,38 @@ const PRODUTOS = [
         tela: "Você lê o rótulo? 🔍",
         texto: [
           "Você já parou pra ler o que tem na sua vitamina de cabelo?",
-          "Muita gente compra só pela embalagem e nem olha a fórmula.",
+          "Muita gente compra só pela embalagem, e o que importa são os nutrientes lá dentro.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
-          "É uma cápsula depois do almoço e tá feito.",
+          "É uma cápsula por dia, depois do almoço, e tá feito.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-26",
-        tela: "Vai comprar vitamina de cabelo? 👀",
+        tela: "Não compra a primeira vitamina 👀",
         texto: [
-          "Vai comprar vitamina pro cabelo? Olha isso antes.",
+          "Vitamina de cabelo: não compra a primeira que aparecer.",
           "Vê se ela junta vários nutrientes ou se você vai ter que comprar um monte de pote.",
           "Então deixa eu te apresentar o Fit Hair.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
-          "É uma por dia, depois da refeição, e segue a vida.",
+          "É uma cápsula por dia, depois da refeição, e segue a vida.",
           "E o kit com três tá saindo bem mais em conta do que comprar separado.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
           "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
         ]
       },
       {
         id: "fh-27",
-        tela: "Só biotina ou fórmula completa? 🤔",
+        tela: "Zinco e cobre pro cabelo? 🤔",
         texto: [
-          "Só biotina ou uma fórmula com vários nutrientes, qual você escolheria?",
-          "Porque o cabelo não precisa só de biotina, né?",
-          "E é pra isso que existe o Fit Hair.",
+          "Você sabia que vitamina de cabelo pode ter até zinco e cobre?",
+          "Quando o assunto é cabelo, todo mundo fala de biotina e esquece dos outros nutrientes.",
+          "Por isso que eu quero te mostrar o Fit Hair.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
-          "Tomou uma cápsula no dia, já foi.",
+          "É tomar uma cápsula por dia e já foi.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
           "Se o carrinho laranja ainda aparecer aqui embaixo, é porque ainda não esgotou."
@@ -392,31 +392,31 @@ const PRODUTOS = [
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
           "Basta uma cápsula por dia e já foi.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Dá uma olhada aqui embaixo: se o link ainda tá aí, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-29",
-        tela: "Uma cápsula pra cada coisa? 😵‍💫",
+        tela: "Coleção de potes? 😵‍💫",
         texto: [
-          "Se você toma uma cápsula pra cada coisa, vai gostar disso.",
-          "É uma de biotina, uma de zinco, uma de colágeno. Ninguém aguenta lembrar de tudo.",
+          "Se cuidar do cabelo por dentro virou uma coleção de potes, olha isso.",
+          "É um de biotina, um de zinco, um de colágeno. Ninguém aguenta lembrar de tudo.",
           "Aí que entra o Fit Hair.",
           "Vem biotina, colágeno, silício e zinco, tudo na mesma fórmula.",
           "Você toma uma cápsula por dia e acabou.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Se o link ainda aparece aqui embaixo, é porque ainda tem unidade disponível."
         ]
       },
       {
         id: "fh-30",
         tela: "Esqueceu a vitamina de novo? 🙈",
         texto: [
-          "Esqueceu de tomar a sua vitamina de novo, né?",
-          "Quando a rotina é complicada, a gente larga mesmo. Por isso tem que ser simples.",
+          "Eu sei que você esqueceu de tomar a vitamina do cabelo de novo.",
+          "Acontece. Com muito pote e muito horário pra lembrar, a gente acaba largando o cuidado por dentro.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
           "É só uma cápsula por dia, sem complicar.",
@@ -430,83 +430,83 @@ const PRODUTOS = [
         tela: "E depois dos 40? 💁‍♀️",
         texto: [
           "Depois dos 40, você mudou o jeito de cuidar do cabelo?",
-          "Porque muita mulher continua só no shampoo e esquece de cuidar por dentro.",
+          "Porque é fácil ficar só no shampoo de sempre e esquecer que o cabelo também precisa de nutriente.",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "É biotina, zinco, cobre, vitamina C, tudo no mesmo pote.",
           "Não tem segredo: é uma cápsula por dia.",
           "E o kit com três tá saindo bem mais em conta do que comprar separado.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-32",
-        tela: "Quem se cuida já entendeu isso ✨",
+        tela: "A parte que ninguém vê 👀",
         texto: [
-          "A mulher que se cuida de verdade não cuida só por fora.",
-          "Ela já entendeu que o cabelo também precisa de nutriente.",
+          "Tem mulher que capricha no cabelo e esquece justamente a parte que ninguém vê.",
+          "É a parte de dentro, porque cabelo também precisa de nutriente.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
           "Uma cápsula por dia, e você nem precisa pensar mais nisso.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
-          "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
+          "Olha aqui embaixo: se o carrinho laranja ainda tá aí, é porque não esgotou."
         ]
       },
       {
         id: "fh-33",
-        tela: "Sem meia hora no banheiro ⏱️",
+        tela: "Hoje não vou lavar o cabelo ⏱️",
         texto: [
-          "Cuidar do cabelo não precisa custar meia hora do seu dia.",
-          "Dá pra cuidar por dentro também, e essa parte é a mais simples de todas.",
+          "Tem dia que a gente olha pro chuveiro e desiste de lavar o cabelo.",
+          "Dá trabalho mesmo. Mas tem uma parte do cuidado que é rapidinha: a de dentro.",
           "Então deixa eu te apresentar o Fit Hair.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
           "É uma cápsula por dia, depois de comer, e pronto.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
           "Se o carrinho laranja ainda aparecer aqui embaixo, é porque ainda não esgotou."
         ]
       },
       {
         id: "fh-34",
-        tela: "Não começa no salão 💇‍♀️",
+        tela: "Chegou a festa, lembrou do cabelo 🎉",
         texto: [
-          "Cuidar do cabelo não começa no salão, sabia?",
-          "O salão cuida do fio por fora. Por dentro, quem tem que cuidar é você.",
+          "Chegou convite de festa, aí todo mundo lembra que tem cabelo.",
+          "Mas o cabelo não precisa de nutriente só na véspera, né?",
           "E é pra isso que existe o Fit Hair.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
-          "É uma cápsula depois do almoço e tá feito.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "É uma cápsula por dia, depois do almoço, e tá feito.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
         ]
       },
       {
         id: "fh-35",
         tela: "Salão todo mês, e no resto? 💇‍♀️",
         texto: [
-          "Você vai no salão todo mês, mas e nos outros dias?",
-          "Nos outros dias o seu cabelo também precisa de cuidado, principalmente por dentro.",
+          "Você sai do salão toda feliz, e no resto do mês o cabelo que se vire.",
+          "Só que nos outros dias ele também precisa de cuidado, inclusive por dentro.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
-          "É uma por dia, depois da refeição, e segue a vida.",
+          "É uma cápsula por dia, depois da refeição, e segue a vida.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, pode ter acabado."
         ]
       },
       {
         id: "fh-36",
-        tela: "Não é mais um creme 🙅‍♀️",
+        tela: "Mais um creme? Calma 🙅‍♀️",
         texto: [
           "Seu cabelo não precisa de mais um creme.",
           "Creme ele já tem de sobra. O que quase sempre fica de fora é o cuidado por dentro.",
           "Aí que entra o Fit Hair.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
-          "Tomou uma cápsula no dia, já foi.",
+          "É tomar uma cápsula por dia e já foi.",
           "E o kit com três tá saindo bem mais em conta do que comprar separado.",
           "Só que é oferta relâmpago, e oferta relâmpago acaba do nada.",
-          "Se você ainda tá vendo o carrinho laranja aqui embaixo, é porque ainda tem algumas unidades."
+          "Vê se o link ainda aparece aqui embaixo. Se aparecer, ainda dá pra pegar o seu."
         ]
       },
       {
@@ -514,39 +514,39 @@ const PRODUTOS = [
         tela: "Se o seu cabelo falasse... 🗣️",
         texto: [
           "Se o seu cabelo falasse, o que você acha que ele ia pedir?",
-          "Aposto que não era mais uma máscara. Era lembrar dos nutrientes também.",
+          "Aposto que não ia pedir mais uma máscara. Ia pedir pra você lembrar dos nutrientes.",
           "É aí que entra o Fit Hair, da Always Fit.",
           "Vem biotina, colágeno, silício e zinco, tudo na mesma fórmula.",
           "Basta uma cápsula por dia e já foi.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-38",
-        tela: "Rotina corrida e cabelo lindo? 😅",
+        tela: "O cabelo fica pra quando der? 😅",
         texto: [
-          "Você come correndo, dorme tarde e ainda quer o cabelo lindo?",
+          "Você come correndo, dorme tarde, e o cabelo fica pra quando der?",
           "Calma, tá todo mundo nessa. Mas dá pra cuidar por dentro sem complicar.",
           "Por isso que eu quero te mostrar o Fit Hair.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
           "Você toma uma cápsula por dia e acabou.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
           "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
         ]
       },
       {
         id: "fh-39",
-        tela: "Se você ama seu cabelo, para aqui 💕",
+        tela: "Qual creme você não empresta? 💕",
         texto: [
-          "Se você ama cuidar do cabelo, para tudo e olha isso.",
-          "Você já faz a sua parte por fora. Agora falta cuidar por dentro.",
+          "Qual produto de cabelo você não empresta pra ninguém?",
+          "Todo mundo tem um. Mas aposto que você pensou em creme, e não em nutriente.",
           "Olha esse aqui: é o Fit Hair, da Always Fit.",
           "É biotina, zinco, cobre, vitamina C, tudo no mesmo pote.",
           "É só uma cápsula por dia, sem complicar.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
           "Se o carrinho laranja ainda aparecer aqui embaixo, é porque ainda não esgotou."
         ]
@@ -556,41 +556,41 @@ const PRODUTOS = [
         tela: "Tudo isso numa cápsula? 😮",
         texto: [
           "Olha o tanto de coisa que cabe numa cápsula só.",
-          "E é pra quem quer cuidar do cabelo, da pele e da unha por dentro.",
+          "Tudo isso pra quem quer cuidar do cabelo, da pele e da unha por dentro.",
           "Então deixa eu te apresentar o Fit Hair.",
-          "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
+          "Tem biotina, zinco, selênio, ferro, cobre, colágeno e ainda vitamina C e vitamina E.",
           "Não tem segredo: é uma cápsula por dia.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Dá uma olhada aqui embaixo: se o link ainda tá aí, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-41",
-        tela: "Cabelo, pele e unha 💅",
+        tela: "O armário já não fecha mais 💅",
         texto: [
-          "Cabelo, pele e unha: você compra um produto pra cada um?",
-          "Aí junta um monte de pote no armário e no fim não usa nenhum direito.",
+          "Um pote pro cabelo, um pra pele, um pra unha, e o armário já não fecha mais.",
+          "Só que cabelo, pele e unha têm uma coisa em comum: precisam de nutriente.",
           "E é pra isso que existe o Fit Hair.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
           "Uma cápsula por dia, e você nem precisa pensar mais nisso.",
           "E o kit com três tá saindo bem mais em conta do que comprar separado.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, pode ter acabado."
         ]
       },
       {
         id: "fh-42",
-        tela: "Por que tanta gente compra de novo? 🔁",
+        tela: "Tem gente que compra de novo 🔁",
         texto: [
-          "Sabe aquele produto que muita gente compra e depois volta pra comprar de novo?",
-          "É que cabelo pede constância, e o que é simples a gente consegue manter.",
+          "Tem gente que termina esse pote e volta pra comprar de novo.",
+          "E ele é pra cuidar do cabelo por dentro, aquela parte que a gente costuma esquecer.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
           "É uma cápsula por dia, depois de comer, e pronto.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "Só que é oferta relâmpago, e oferta relâmpago acaba do nada.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Se o link ainda aparece aqui embaixo, é porque ainda tem unidade disponível."
         ]
       },
       {
@@ -598,27 +598,27 @@ const PRODUTOS = [
         tela: "Cheio de avaliação positiva ⭐",
         texto: [
           "Esse pote aqui tá cheio de avaliação positiva, e eu fui entender por quê.",
-          "O cabelo precisa de nutriente, e aqui já vem vários juntos.",
-          "Aí que entra o Fit Hair.",
+          "Olhei a fórmula, e já vem vários nutrientes juntos pra cuidar do cabelo por dentro.",
+          "Esse aqui é o Fit Hair, da Always Fit.",
           "É biotina, cisteína, cobre, zinco e ainda vem vitamina junto, numa cápsula só.",
-          "É uma cápsula depois do almoço e tá feito.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "É uma cápsula por dia, depois do almoço, e tá feito.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
-          "Vou deixar o link aqui embaixo. Se ele ainda aparecer pra você, é porque ainda tem."
+          "O link tá aqui embaixo. Se ele ainda aparece pra você, é porque ainda tem unidade."
         ]
       },
       {
         id: "fh-44",
-        tela: "Ficou na dúvida? 🤔",
+        tela: "Esse pote vive aparecendo aí? 🤔",
         texto: [
-          "Você já viu esse pote aparecer por aqui e ficou na dúvida?",
+          "Você já viu esse pote mil vezes por aqui e nunca parou pra ver o que é?",
           "Então deixa eu te explicar rapidinho, porque é bem simples.",
           "Esse é o Fit Hair, da Always Fit, pra cuidar do cabelo por dentro.",
           "Tem biotina, zinco, selênio, colágeno, tudo na mesma fórmula.",
-          "É uma por dia, depois da refeição, e segue a vida.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
-          "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
+          "É uma cápsula por dia, depois da refeição, e segue a vida.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
+          "Olha aqui embaixo: se o carrinho laranja ainda tá aí, é porque não esgotou."
         ]
       },
       {
@@ -626,11 +626,11 @@ const PRODUTOS = [
         tela: "Antes de comprar o Fit Hair ⚠️",
         texto: [
           "Tá pensando em comprar o Fit Hair? Assiste isso antes.",
-          "Tem um detalhe que muita gente não repara, e eu já te conto.",
-          "Primeiro, o que é: o Fit Hair é pra você cuidar do cabelo por dentro.",
+          "Tem um detalhe na hora de comprar, e eu já te conto.",
+          "Olha só: o Fit Hair é pra você cuidar do cabelo por dentro.",
           "Vem biotina, colágeno, silício e zinco, tudo na mesma fórmula.",
-          "Tomou uma cápsula no dia, já foi.",
-          "E olha o kit com três: tá bem mais em conta do que levar um por um.",
+          "É tomar uma cápsula por dia e já foi.",
+          "E o detalhe é esse: o kit com três tá bem mais em conta do que levar um por um.",
           "Mas já te aviso: é oferta relâmpago, então pode acabar a qualquer momento.",
           "Se o carrinho laranja ainda aparecer aqui embaixo, é porque ainda não esgotou."
         ]
@@ -641,17 +641,17 @@ const PRODUTOS = [
         texto: [
           "Não compra o Fit Hair separado.",
           "Calma que eu já te explico o porquê.",
-          "O Fit Hair é pra quem quer cuidar do cabelo por dentro, e não só no shampoo.",
+          "O Fit Hair é pra quem quer cuidar do cabelo por dentro, e não ficar só no shampoo.",
           "Em vez de um pote pra cada coisa, já vem biotina, zinco, ferro e colágeno juntos.",
           "Basta uma cápsula por dia e já foi.",
-          "E o kit com três tá saindo bem mais em conta do que comprar separado, por isso que eu falei.",
+          "E o kit com três tá saindo bem mais em conta. Por isso que eu falei pra não comprar separado.",
           "O problema é que é oferta relâmpago, e eu não sei até quando fica.",
-          "Então, se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
+          "Se o link ainda tá aparecendo aqui embaixo, ainda dá tempo de pegar o seu."
         ]
       },
       {
         id: "fh-47",
-        tela: "Duvido que você lembre 😏",
+        tela: "Duvido que você lembre disso 😏",
         texto: [
           "Eu duvido que você lembre de cuidar do cabelo por dentro.",
           "Por fora todo mundo lembra: é shampoo, é creme, é óleo. E os nutrientes?",
@@ -660,48 +660,48 @@ const PRODUTOS = [
           "Você toma uma cápsula por dia e acabou.",
           "E pegando o kit com três, sai bem mais em conta do que comprar separado.",
           "Só tem um detalhe: isso é oferta relâmpago e pode sair do ar a qualquer momento.",
-          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, acabou."
+          "Se o carrinho laranja ainda tiver aí embaixo, ainda dá tempo. Se sumiu, pode ter acabado."
         ]
       },
       {
         id: "fh-48",
-        tela: "Além de lavar, faz o quê? 🧐",
+        tela: "Fala três coisas, valendo 🧐",
         texto: [
-          "O que você faz pelo seu cabelo além de lavar e secar?",
-          "Se você demorou pra responder, tá na hora de cuidar dele por dentro também.",
+          "Faz um teste: fala três coisas que você faz pelo seu cabelo, sem contar lavar.",
+          "Se você travou na segunda, tá na hora de lembrar dos nutrientes também.",
           "E é pra isso que existe o Fit Hair.",
           "Aqui dentro tem biotina, zinco, selênio e vitamina E, tudo no mesmo pote.",
           "É só uma cápsula por dia, sem complicar.",
-          "E no kit com três, cada pote sai bem mais em conta do que comprando separado.",
+          "E no kit com três, cada pote sai bem mais em conta do que se você comprar separado.",
           "Só que é oferta relâmpago, e oferta relâmpago acaba do nada.",
-          "Enquanto o link aparecer aqui embaixo, é porque ainda tem unidade disponível."
+          "Vê se o link ainda aparece aqui embaixo. Se aparecer, ainda dá pra pegar o seu."
         ]
       },
       {
         id: "fh-49",
-        tela: "Cabe no seu cafezinho ☕",
+        tela: "Tem tempo pro café, né? ☕",
         texto: [
           "Você toma café todo dia, certo? Então dá pra cuidar do cabelo todo dia também.",
           "Se cabe um cafezinho na rotina, cabe um cuidado por dentro.",
           "Foi por isso que eu trouxe o Fit Hair pra você ver.",
           "Tem biotina, zinco, ferro, cisteína, tudo numa cápsula só.",
           "Não tem segredo: é uma cápsula por dia.",
-          "Só não compra separado, porque o kit com três tá saindo bem mais em conta.",
+          "E não compra separado, viu? O kit com três tá saindo bem mais em conta.",
           "O problema é que essa é uma oferta relâmpago, então pode acabar a qualquer momento.",
           "Se você ainda tá vendo o carrinho laranja aqui embaixo, é porque ainda tem algumas unidades."
         ]
       },
       {
         id: "fh-50",
-        tela: "O que será que ela faz? 👀",
+        tela: "O que será que ela passa? 👀",
         texto: [
-          "Sabe aquela pessoa que todo mundo elogia o cabelo, e você fica pensando no que ela faz?",
-          "Quem cuida bem do cabelo não cuida só por fora. Lembra dos nutrientes também.",
+          "Você já perguntou pra alguém o que ela passa no cabelo?",
+          "A gente sempre pergunta do creme e do shampoo. Dos nutrientes, ninguém pergunta.",
           "Aí que entra o Fit Hair.",
           "Ele junta biotina, ferro, zinco e cisteína numa cápsula só.",
           "Uma cápsula por dia, e você nem precisa pensar mais nisso.",
           "E olha o kit com três: tá bem mais em conta do que levar um por um.",
-          "Só que é oferta relâmpago: depois que você rolar esse vídeo, talvez não pegue ela de novo.",
+          "Só que é oferta relâmpago: se você passar esse vídeo, pode ser que não pegue ela de novo.",
           "Se o link ainda estiver aparecendo aqui embaixo, é porque ainda tem algumas unidades disponíveis."
         ]
       }
