@@ -154,6 +154,31 @@ function produto(p) {
   });
 }
 
+// Sons de toque, só em tela de toque. O próprio navegador gera, sem arquivo de áudio.
+let audio;
+function pop(de, ate) {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    audio.resume();
+    const t = audio.currentTime + .01, som = audio.createOscillator(), vol = audio.createGain();
+    som.frequency.setValueAtTime(de, t);
+    som.frequency.exponentialRampToValueAtTime(ate, t + .08);
+    vol.gain.setValueAtTime(.25, t);
+    vol.gain.exponentialRampToValueAtTime(.001, t + .12);
+    som.connect(vol).connect(audio.destination);
+    som.start(t);
+    som.stop(t + .13);
+  } catch (e) {}
+}
+document.addEventListener("click", ev => {
+  if (!matchMedia("(pointer: coarse)").matches) return;
+  const alvo = ev.target.closest(".produto, .voltar, .abrir");
+  if (!alvo) return;
+  if (!alvo.matches(".abrir")) pop(420, 840);
+  else if (alvo.ariaExpanded === "true") pop(700, 350);
+  else pop(500, 1000);
+}, true);
+
 function rota() {
   const p = PRODUTOS.find(x => "#" + x.id === location.hash);
   p ? produto(p) : inicio();
